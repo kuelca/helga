@@ -1,3 +1,3 @@
 ### orders:
-[[any fish]]
-[[any cod]]
+[[any raw fish]]
+[[any raw cod]]

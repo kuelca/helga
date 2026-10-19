@@ -1,4 +1,5 @@
 
+### price:
+30 coins
 ### accepts:
-[[dried herring]]
 [[filleted herring]]

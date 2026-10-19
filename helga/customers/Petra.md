@@ -1,4 +1,4 @@
 ### orders:
 [[any dried]]
-[[any cod]]
-[[any herring]]
+[[any raw cod]]
+[[any raw herring]]

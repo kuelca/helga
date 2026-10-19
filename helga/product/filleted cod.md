@@ -1,5 +1,5 @@
 ### ingredients:
-[[cod]]
+[[Cod (треска)]]
 
 ### method:
 [[filleting]]

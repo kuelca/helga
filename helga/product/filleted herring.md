@@ -1,5 +1,5 @@
 ### ingredients:
-[[herring]]
+[[Herring (сельдь)]]
 
 ### method:
 [[filleting]]
