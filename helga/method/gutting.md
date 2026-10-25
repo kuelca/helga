@@ -1,19 +1,15 @@
 ### instruments:
 [[knife]]
-[[packing paper]]
+
 
 ### ingredients:
-any fish
+any fish or squid
 
 
 ### steps:
 - put fish on board
-- remove scales
-- cut off head & tail
 - open fish 
 - remove insides
-- remove skeleton
-- pack
-
+- close fish
 ### time:
 [[instant]]

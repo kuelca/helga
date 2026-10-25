@@ -1,0 +1,292 @@
+{
+  "main": {
+    "id": "389f0f9a74bfa974",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea186c197af6df4f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "727a8355127d80c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "pack.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "pack"
+            }
+          },
+          {
+            "id": "bbc2a034aa803cac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "reputation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "reputation"
+            }
+          },
+          {
+            "id": "509c69c31f03d4b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "customers/6 level/Erika.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Erika"
+            }
+          },
+          {
+            "id": "e3f46ed055765fdb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "reputation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "reputation"
+            }
+          },
+          {
+            "id": "740d61fa37c6e4c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "customers/1 level/Annika.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Annika"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a9e34a103db4fd53",
+    "type": "split",
+    "children": [
+      {
+        "id": "b4dc5f61e5d9c649",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "97ea872a94165c42",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "ec1da8a550c26eeb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "82b711736fb5c468",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 384.16668701171875
+  },
+  "right": {
+    "id": "3eb4c1e5a08cfcc9",
+    "type": "split",
+    "children": [
+      {
+        "id": "3b4cb1f696deba97",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "22a7b42f346ecbb1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "product/filleted/deboned/deboned salmon fillet.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "5f5901a99ee1eb6b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "product/filleted/deboned/deboned salmon fillet.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "2910a97669409a6b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "d503870ce2128671",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "e8533942827a189d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "product/filleted/deboned/deboned salmon fillet.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "740d61fa37c6e4c6",
+  "lastOpenFiles": [
+    "customers/1 level/Elma.md",
+    "customers/1 level/Johannes.md",
+    "customers/1 level/Petra.md",
+    "customers/1 level/Teimo.md",
+    "customers/2 level/Gerda.md",
+    "customers/2 level/Lükka.md",
+    "customers/2 level/Olli.md",
+    "customers/3 level/Albert.md",
+    "customers/3 level/Karoliina.md",
+    "customers/3 level/Klaus.md",
+    "customers/3 level/Maria.md",
+    "customers/3 level/Tilda.md",
+    "customers/4 level/Eva.md",
+    "customers/4 level/Frida.md",
+    "customers/4 level/Gustav.md",
+    "customers/4 level/Jüri.md",
+    "customers/4 level/Katja.md",
+    "customers/4 level/Tapani Vajavaara (finnish metal music guy).md",
+    "customers/5 level/working men/Bjørn.md",
+    "customers/5 level/working men/Ingrid.md",
+    "customers/5 level/working men/Irvin.md",
+    "customers/5 level/working men/Jakob.md",
+    "customers/5 level/working men/Karl.md",
+    "customers/5 level/working men/Sébastien.md",
+    "customers/5 level/Astrid.md",
+    "customers/5 level/Elisebeht.md",
+    "assets/petra.png",
+    "assets/johannes.png",
+    "customers/6 level/Без названия",
+    "customers/5 level/working men",
+    "assets/teimo.png",
+    "customers/6 level",
+    "customers/5 level",
+    "customers/4 level",
+    "customers/3 level",
+    "customers/2 level",
+    "customers/1 level",
+    "assets/bg_table.png",
+    "assets/bg.png",
+    "product/patties",
+    "product/roe"
+  ]
+}

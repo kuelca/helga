@@ -1,9 +1,8 @@
 ### instruments:
 [[knife]]
-[[packing paper]]
 
 ### ingredients:
-any fish
+gutted fish
 
 
 ### steps:
@@ -13,7 +12,7 @@ any fish
 - open fish 
 - remove insides
 - remove skeleton
-- pack
+
 
 ### time:
 [[instant]]

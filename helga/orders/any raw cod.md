@@ -2,4 +2,4 @@
 ### price:
 90 coins
 ### accepts:
-[[filleted cod]]
+[[cod fillet]]
