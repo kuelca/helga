@@ -1,9 +1,12 @@
-==🔴coalfish==
-cod - белый
+==🔴red perch== 
 ==🟠eel==
 ==🟡halibut==
 ==🟢herring -== 
 ==🔵mackerel==
 ==🟣plaice==
-red perch - голубой
+coalfish- голубой
 salmon - лососевый
+cod - белый
+
+squid - black
+scallop - 

@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "product/filleted/deboned/deboned halibut fillet.md",
+                "file": "catch/fish/colors.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "deboned halibut fillet"
+              "title": "colors"
             }
           }
         ],
@@ -262,10 +262,10 @@
   },
   "active": "82ce4659c8ab58ef",
   "lastOpenFiles": [
+    "product/filleted/deboned/deboned halibut fillet.md",
     "product/filleted/halibut fillet.md",
     "product/filleted/herring fillet.md",
     "product/filleted/salmon fillet.md",
-    "product/filleted/deboned/deboned halibut fillet.md",
     "product/filleted/deboned/deboned salmon fillet.md",
     "method/gutting.md",
     "method/filleting.md",
