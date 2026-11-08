@@ -1,5 +1,5 @@
 ### ingredients:
-[[haddock fillet]]
+[[halibut fillet]]
 
 ### method:
 [[deboning]]

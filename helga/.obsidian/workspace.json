@@ -69,16 +69,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "customers/1 level/Annika.md",
+                "file": "catch/fish/Cod (треска).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Annika"
+              "title": "Cod (треска)"
+            }
+          },
+          {
+            "id": "82ce4659c8ab58ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "product/filleted/deboned/deboned halibut fillet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deboned halibut fillet"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -140,7 +154,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 384.16668701171875
+    "width": 381.5
   },
   "right": {
     "id": "3eb4c1e5a08cfcc9",
@@ -242,51 +256,54 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "bases:Создать новую базу": false
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "740d61fa37c6e4c6",
+  "active": "82ce4659c8ab58ef",
   "lastOpenFiles": [
-    "customers/1 level/Elma.md",
-    "customers/1 level/Johannes.md",
-    "customers/1 level/Petra.md",
-    "customers/1 level/Teimo.md",
-    "customers/2 level/Gerda.md",
-    "customers/2 level/Lükka.md",
-    "customers/2 level/Olli.md",
-    "customers/3 level/Albert.md",
-    "customers/3 level/Karoliina.md",
-    "customers/3 level/Klaus.md",
-    "customers/3 level/Maria.md",
-    "customers/3 level/Tilda.md",
-    "customers/4 level/Eva.md",
-    "customers/4 level/Frida.md",
-    "customers/4 level/Gustav.md",
-    "customers/4 level/Jüri.md",
-    "customers/4 level/Katja.md",
-    "customers/4 level/Tapani Vajavaara (finnish metal music guy).md",
-    "customers/5 level/working men/Bjørn.md",
-    "customers/5 level/working men/Ingrid.md",
-    "customers/5 level/working men/Irvin.md",
-    "customers/5 level/working men/Jakob.md",
-    "customers/5 level/working men/Karl.md",
-    "customers/5 level/working men/Sébastien.md",
-    "customers/5 level/Astrid.md",
-    "customers/5 level/Elisebeht.md",
-    "assets/petra.png",
-    "assets/johannes.png",
-    "customers/6 level/Без названия",
-    "customers/5 level/working men",
+    "product/filleted/halibut fillet.md",
+    "product/filleted/herring fillet.md",
+    "product/filleted/salmon fillet.md",
+    "product/filleted/deboned/deboned halibut fillet.md",
+    "product/filleted/deboned/deboned salmon fillet.md",
+    "method/gutting.md",
+    "method/filleting.md",
+    "method/deboning.md",
+    "catch/fish/colors.md",
+    "catch/fish/Coalfish (сайда).md",
+    "catch/fish/Cod (треска).md",
+    "catch/fish/Eel (угорь).md",
+    "catch/molluscs/Squid (кальмар).md",
+    "catch/molluscs/Scallop (гребешок).md",
+    "catch/molluscs/Mussel (Голубая мидия).md",
+    "catch/fish/Salmon (сёмга).md",
+    "catch/fish/Red perch (окунь клювач).md",
+    "catch/fish/Plaice (камбала).md",
+    "catch/fish/Mackerel (скумбрия).md",
+    "catch/fish/Herring (сельдь).md",
+    "catch/fish/Halibut (палтус).md",
+    "hot smoked cod.md",
+    "reputation.md",
+    "events.md",
+    "cod lutefisk.md",
+    "coalfish lutefisk.md",
     "assets/teimo.png",
-    "customers/6 level",
-    "customers/5 level",
-    "customers/4 level",
-    "customers/3 level",
-    "customers/2 level",
-    "customers/1 level",
+    "assets/petra.png",
+    "assets/menu concept.png",
+    "assets/johannes.png",
     "assets/bg_table.png",
     "assets/bg.png",
-    "product/patties",
-    "product/roe"
+    "assets/432ppi/logo v1 black.png",
+    "assets/A9R17xnrg3_uedomf_6w4.tmp",
+    "assets/~ai-daa43ff7-7b78-4ecd-a87b-df0d3fcb8333_.tmp",
+    "assets/A9Rpb0szu_1mb38nx_6tk.tmp",
+    "assets/432ppi/logo v1 black.png.tmp$$",
+    "assets/432ppi",
+    "assets/c7671f2c-1dc4-48d4-84a1-e12703fe0df1.tmp",
+    "assets/A9R125mqzf_uedomc_6w4.tmp",
+    "assets/~ai-523e9475-5e8c-4e02-ae23-2d08e1cc8f3e_.tmp",
+    "assets/A9Rxb136y_1mb38nu_6tk.tmp",
+    "assets/A9Roc4fd0_uedom9_6w4.tmp"
   ]
 }

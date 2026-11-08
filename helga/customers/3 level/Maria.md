@@ -1,4 +1,4 @@
 gender: female
-26 y.o 
+29 y.o 
 occupation: teacher
 

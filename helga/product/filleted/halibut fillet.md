@@ -1,5 +1,5 @@
 ### ingredients:
-[[Salmon (сёмга)]]
+[[Halibut (палтус)]]
 
 ### method:
 [[filleting]]

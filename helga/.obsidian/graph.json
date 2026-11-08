@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "path:catch",
+  "search": "path:customers  ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -25,6 +25,6 @@
   "repelStrength": 9.42936718699398,
   "linkStrength": 0.931601787680549,
   "linkDistance": 85,
-  "scale": 1.4769860980686642,
+  "scale": 1.053497942386842,
   "close": false
 }

@@ -1,2 +1,2 @@
 gender: male
-annika's husband
+[[Annika]]'s husband

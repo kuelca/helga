@@ -3,3 +3,4 @@ gender: male
 occupation: sailor 
 
 has [[Ingrid|boss]]
+has [[Waldemar|brother]]
