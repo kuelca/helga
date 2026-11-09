@@ -10,3 +10,4 @@ cod - белый
 
 squid - black
 scallop - 
+mussel - 
