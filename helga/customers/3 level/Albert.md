@@ -1,1 +1,3 @@
 gender: male
+age: 
+occupation: 

@@ -1,3 +1,3 @@
 gender: male
-15 y.o
+age: 15 y.o
 occupation: mailman

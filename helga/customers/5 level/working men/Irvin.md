@@ -1,5 +1,5 @@
 gender: male
-32 y.o
+age: 32 y.o
 occupation: blacksmith
 
 has [[Bjørn|brother]]

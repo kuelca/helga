@@ -1,5 +1,5 @@
 gender: male
-35 y.o
+age: 35 y.o
 occupation: carpenter
 
 has [[Irvin|brother]]

@@ -1,1 +1,3 @@
 gender: female
+age: 
+occupation: 

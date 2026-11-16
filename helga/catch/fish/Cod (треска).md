@@ -6,9 +6,9 @@ rarity: common
 
 ### products:
 [[gutted cod]]
-[[cod fillet]]
-[[deboned cod fillet]]
-[[cod roe]]
+[[whole]]
+[[fillet]]
+[[roe]]
 [[hot smoked cod]]
 [[cod lutefisk]]
 

@@ -1,5 +1,5 @@
 ### price:
 40 coins
 ### accepts:
-[[cod fillet]]
+[[whole]]
 [[herring fillet]]
