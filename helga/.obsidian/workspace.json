@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "product/fish stew.md",
+                "file": "method/gutting/smoking/canning/canning.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "fish stew"
+              "title": "canning"
             }
           }
         ],
@@ -260,8 +260,26 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "82ce4659c8ab58ef",
+  "active": "97ea872a94165c42",
   "lastOpenFiles": [
+    "method/gutting/filleting/filleting.md",
+    "method/gutting/smoking/canning/canning.md",
+    "method/gutting/drying/drying.md",
+    "method/gutting/gutting.md",
+    "method/gutting/smoking/roulette",
+    "method/gutting/filleting/grinding/dumplings",
+    "method/gutting/filleting/grinding/patties",
+    "method/gutting/filleting/salting/roe",
+    "method/gutting/filleting/lutefisk",
+    "method/gutting/smoking/canning",
+    "method/gutting/filleting/grinding",
+    "method/gutting/filleting/salting",
+    "method/gutting/stew brewing",
+    "method/gutting/filleting/deboning.md",
+    "method/gutting/smoking/smoking.md",
+    "method/gutting/drying",
+    "Без названия.md",
+    "product/fish stew.md",
     "product/cod liver.md",
     "product/roe/roe.md",
     "product/roe/plaice roe.md",
@@ -273,7 +291,6 @@
     "product/filleted/deboned/deboned mackerel fillet.md",
     "product/filleted/deboned/deboned halibut fillet.md",
     "product/dried/dried.md",
-    "method/deboning.md",
     "product/dried/dried herring.md",
     "customers/1 level/Elma.md",
     "customers/1 level/Annika.md",
@@ -281,29 +298,12 @@
     "customers/1 level/Petra.md",
     "customers/1 level/Teimo.md",
     "customers/2 level/Gerda.md",
-    "customers/2 level/Lükka.md",
-    "customers/2 level/Olli.md",
-    "customers/3 level/Albert.md",
-    "customers/3 level/Karoliina.md",
-    "customers/3 level/Klaus.md",
-    "customers/3 level/Maria.md",
-    "customers/3 level/Tilda.md",
     "assets/teimo.png",
     "assets/petra.png",
     "assets/menu concept.png",
     "assets/johannes.png",
     "assets/bg_table.png",
     "assets/bg.png",
-    "assets/432ppi/logo v1 black.png",
-    "assets/A9R17xnrg3_uedomf_6w4.tmp",
-    "assets/~ai-daa43ff7-7b78-4ecd-a87b-df0d3fcb8333_.tmp",
-    "assets/A9Rpb0szu_1mb38nx_6tk.tmp",
-    "assets/432ppi/logo v1 black.png.tmp$$",
-    "assets/432ppi",
-    "assets/c7671f2c-1dc4-48d4-84a1-e12703fe0df1.tmp",
-    "assets/A9R125mqzf_uedomc_6w4.tmp",
-    "assets/~ai-523e9475-5e8c-4e02-ae23-2d08e1cc8f3e_.tmp",
-    "assets/A9Rxb136y_1mb38nu_6tk.tmp",
-    "assets/A9Roc4fd0_uedom9_6w4.tmp"
+    "assets/432ppi/logo v1 black.png"
   ]
 }

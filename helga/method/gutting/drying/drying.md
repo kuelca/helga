@@ -3,17 +3,20 @@
 [[drying rack]]
 
 ### ingredients:
-any fish
+any gutted 
 [[salt]]
 
 
 ### steps:
-- put fish on board
-- remove scales
-- open fish
-- remove insides
+- take fish
 - put on drying rack
 -- 1 day wait --
 
 ### time:
 [[one day]]
+
+
+
+later:
+opt ingredients:
+diff spices

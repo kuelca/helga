@@ -1,5 +1,7 @@
 ### instruments:
 [[knife]]
+[[tweezers]]
+
 
 ### ingredients:
 gutted fish
@@ -7,12 +9,9 @@ gutted fish
 
 ### steps:
 - put fish on board
-- remove scales
 - cut off head & tail
-- open fish 
-- remove insides
+- cut in half
 - remove skeleton
-
-
+- cut into pieces
 ### time:
 [[instant]]
