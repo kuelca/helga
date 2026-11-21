@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "method/gutting/smoking/canning/canning.md",
+                "file": "catch/molluscs/Mussel (Голубая мидия).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "canning"
+              "title": "Mussel (Голубая мидия)"
             }
           }
         ],
@@ -260,12 +260,24 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "97ea872a94165c42",
+  "active": "82ce4659c8ab58ef",
   "lastOpenFiles": [
-    "method/gutting/filleting/filleting.md",
-    "method/gutting/smoking/canning/canning.md",
-    "method/gutting/drying/drying.md",
+    "catch/molluscs/Scallop (гребешок).md",
+    "catch/molluscs/Squid (кальмар).md",
+    "catch/fish/Red perch (окунь клювач).md",
+    "catch/fish/Salmon (сёмга).md",
+    "catch/fish/Plaice (камбала).md",
+    "catch/fish/Mackerel (скумбрия).md",
+    "catch/fish/Herring (сельдь).md",
+    "catch/fish/Halibut (палтус).md",
+    "catch/fish/Eel (угорь).md",
+    "catch/fish/Cod (треска).md",
+    "catch/molluscs/Mussel (Голубая мидия).md",
+    "catch/fish/Coalfish (сайда).md",
     "method/gutting/gutting.md",
+    "method/gutting/smoking/canning/canning.md",
+    "method/gutting/filleting/filleting.md",
+    "method/gutting/drying/drying.md",
     "method/gutting/smoking/roulette",
     "method/gutting/filleting/grinding/dumplings",
     "method/gutting/filleting/grinding/patties",
@@ -286,18 +298,6 @@
     "product/patties/каклеты треска палтус.md",
     "product/filleted/deboned/fillet.md",
     "product/filleted/whole.md",
-    "product/filleted/salmon fillet.md",
-    "product/filleted/deboned/deboned salmon fillet.md",
-    "product/filleted/deboned/deboned mackerel fillet.md",
-    "product/filleted/deboned/deboned halibut fillet.md",
-    "product/dried/dried.md",
-    "product/dried/dried herring.md",
-    "customers/1 level/Elma.md",
-    "customers/1 level/Annika.md",
-    "customers/1 level/Johannes.md",
-    "customers/1 level/Petra.md",
-    "customers/1 level/Teimo.md",
-    "customers/2 level/Gerda.md",
     "assets/teimo.png",
     "assets/petra.png",
     "assets/menu concept.png",

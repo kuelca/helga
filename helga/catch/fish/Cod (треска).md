@@ -1,4 +1,5 @@
 
+price: 20 kronas
 white
 ### characteristics:
 65-80 cm, 4-5 kg

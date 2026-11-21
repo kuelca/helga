@@ -14,3 +14,5 @@ any fish or squid
 - close fish
 ### time:
 [[instant]]
+
+### price: 100%

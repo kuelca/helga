@@ -1,0 +1,2 @@
+10 kronas KG=35 SHTUC
+2 KR = 7 PIECES

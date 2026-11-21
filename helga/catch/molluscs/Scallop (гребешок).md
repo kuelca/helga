@@ -1,0 +1,1 @@
+7 kronas/ 5 shtuk
