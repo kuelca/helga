@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "catch/molluscs/Mussel (Голубая мидия).md",
+                "file": "method/gutting/filleting/filleting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mussel (Голубая мидия)"
+              "title": "filleting"
             }
           }
         ],
@@ -154,7 +154,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 381.5
+    "width": 369.5
   },
   "right": {
     "id": "3eb4c1e5a08cfcc9",
@@ -262,18 +262,21 @@
   },
   "active": "82ce4659c8ab58ef",
   "lastOpenFiles": [
-    "catch/molluscs/Scallop (гребешок).md",
-    "catch/molluscs/Squid (кальмар).md",
+    "method/gutting/filleting/lutefisk/lutefisk.md",
+    "coalfish lutefisk.md",
+    "cod lutefisk.md",
     "catch/fish/Red perch (окунь клювач).md",
-    "catch/fish/Salmon (сёмга).md",
     "catch/fish/Plaice (камбала).md",
-    "catch/fish/Mackerel (скумбрия).md",
-    "catch/fish/Herring (сельдь).md",
+    "catch/fish/Salmon (сёмга).md",
     "catch/fish/Halibut (палтус).md",
-    "catch/fish/Eel (угорь).md",
     "catch/fish/Cod (треска).md",
-    "catch/molluscs/Mussel (Голубая мидия).md",
+    "catch/fish/Eel (угорь).md",
     "catch/fish/Coalfish (сайда).md",
+    "catch/fish/Herring (сельдь).md",
+    "catch/molluscs/Squid (кальмар).md",
+    "catch/molluscs/Scallop (гребешок).md",
+    "catch/molluscs/Mussel (Голубая мидия).md",
+    "catch/fish/Mackerel (скумбрия).md",
     "method/gutting/gutting.md",
     "method/gutting/smoking/canning/canning.md",
     "method/gutting/filleting/filleting.md",
@@ -295,9 +298,6 @@
     "product/cod liver.md",
     "product/roe/roe.md",
     "product/roe/plaice roe.md",
-    "product/patties/каклеты треска палтус.md",
-    "product/filleted/deboned/fillet.md",
-    "product/filleted/whole.md",
     "assets/teimo.png",
     "assets/petra.png",
     "assets/menu concept.png",
