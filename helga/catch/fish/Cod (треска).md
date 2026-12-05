@@ -2,7 +2,7 @@
 price: 20 kronas
 white
 
-100 kr
+whole: 100 kr
 ### characteristics:
 65-80 cm, 4-5 kg
 rarity: common

@@ -1,4 +1,4 @@
 
 18 kronas
-8 kr
+whole: 8 kr
 0.4 kg
