@@ -81,10 +81,14 @@
             "id": "82ce4659c8ab58ef",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "customers/1 level/Johannes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Johannes"
             }
           }
         ],
@@ -258,6 +262,28 @@
   },
   "active": "82ce4659c8ab58ef",
   "lastOpenFiles": [
+    "assets/herring/psBDEF.tmp",
+    "assets/herring/ps731A.tmp",
+    "assets/fish sprite v1.psd",
+    "assets/herring/herring_dried.png",
+    "assets/herring/herring_dried.psd",
+    "assets/herring/herring_fillet_top.png",
+    "assets/herring/herring_organs.png",
+    "assets/herring/herring_skeleton.png",
+    "assets/herring/herring_head.png",
+    "assets/herring/herring_tail.png",
+    "assets/herring/fish sprite v1.psd",
+    "assets/herring/herring_fin.png",
+    "assets/herring/fillet_bottom.png",
+    "assets/herring/herring_full.png",
+    "assets/herring",
+    "assets/Новая папка",
+    "customers/1 level/Teimo.md",
+    "assets/teimo.png",
+    "customers/1 level/Petra.md",
+    "customers/1 level/Johannes.md",
+    "customers/1 level/Elma.md",
+    "customers/1 level/Annika.md",
     "orders/any raw fish.md",
     "gutted cod.md",
     "method/gutting/drying/drying.md",
@@ -278,28 +304,9 @@
     "catch/fish/Eel (угорь).md",
     "catch/fish/Cod (треска).md",
     "catch/fish/Coalfish (сайда).md",
-    "coalfish lutefisk.md",
-    "cod lutefisk.md",
     "method/gutting/smoking/roulette",
     "method/gutting/filleting/grinding/dumplings",
     "method/gutting/filleting/grinding/patties",
-    "method/gutting/filleting/salting/roe",
-    "method/gutting/filleting/lutefisk",
-    "method/gutting/smoking/canning",
-    "method/gutting/filleting/grinding",
-    "method/gutting/filleting/salting",
-    "method/gutting/stew brewing",
-    "method/gutting/filleting/deboning.md",
-    "method/gutting/drying",
-    "Без названия.md",
-    "product/fish stew.md",
-    "product/cod liver.md",
-    "assets/teimo.png",
-    "assets/petra.png",
-    "assets/menu concept.png",
-    "assets/johannes.png",
-    "assets/bg_table.png",
-    "assets/bg.png",
-    "assets/432ppi/logo v1 black.png"
+    "method/gutting/filleting/salting/roe"
   ]
 }
